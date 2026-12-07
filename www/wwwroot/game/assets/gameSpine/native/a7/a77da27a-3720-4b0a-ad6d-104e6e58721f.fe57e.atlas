@@ -1,0 +1,13 @@
+
+packed.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huoqiu
+ rotate: false
+ xy: 612, 360
+ size: 173, 84
+ orig: 175, 85
+ offset: 0, 0
+ index: -1

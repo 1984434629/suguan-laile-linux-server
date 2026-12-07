@@ -1,0 +1,118 @@
+
+wukong.png
+size: 291,525
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bitipao
+  rotate: false
+  xy: 259, 26
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+cy
+  rotate: false
+  xy: 2, 231
+  size: 222, 292
+  orig: 222, 292
+  offset: 0, 0
+  index: -1
+hz_0
+  rotate: true
+  xy: 191, 141
+  size: 48, 24
+  orig: 50, 26
+  offset: 1, 1
+  index: -1
+hz_1
+  rotate: true
+  xy: 191, 53
+  size: 86, 94
+  orig: 88, 96
+  offset: 1, 1
+  index: -1
+hz_10
+  rotate: true
+  xy: 169, 2
+  size: 49, 43
+  orig: 51, 45
+  offset: 1, 1
+  index: -1
+hz_11
+  rotate: true
+  xy: 214, 3
+  size: 48, 43
+  orig: 50, 45
+  offset: 1, 1
+  index: -1
+hz_12
+  rotate: true
+  xy: 226, 204
+  size: 44, 60
+  orig: 44, 60
+  offset: 0, 0
+  index: -1
+hz_13
+  rotate: true
+  xy: 226, 159
+  size: 43, 60
+  orig: 43, 60
+  offset: 0, 0
+  index: -1
+hz_2
+  rotate: false
+  xy: 86, 15
+  size: 81, 83
+  orig: 83, 85
+  offset: 1, 1
+  index: -1
+hz_3
+  rotate: false
+  xy: 2, 15
+  size: 82, 83
+  orig: 84, 85
+  offset: 1, 1
+  index: -1
+hz_4
+  rotate: false
+  xy: 191, 191
+  size: 33, 38
+  orig: 35, 40
+  offset: 1, 1
+  index: -1
+hz_5
+  rotate: false
+  xy: 226, 250
+  size: 63, 54
+  orig: 63, 54
+  offset: 0, 0
+  index: -1
+hz_6
+  rotate: false
+  xy: 226, 451
+  size: 63, 72
+  orig: 63, 72
+  offset: 0, 0
+  index: -1
+hz_7
+  rotate: false
+  xy: 2, 100
+  size: 187, 129
+  orig: 189, 131
+  offset: 1, 1
+  index: -1
+hz_8
+  rotate: false
+  xy: 226, 377
+  size: 63, 72
+  orig: 63, 72
+  offset: 0, 0
+  index: -1
+hz_9
+  rotate: false
+  xy: 226, 306
+  size: 62, 69
+  orig: 62, 69
+  offset: 0, 0
+  index: -1

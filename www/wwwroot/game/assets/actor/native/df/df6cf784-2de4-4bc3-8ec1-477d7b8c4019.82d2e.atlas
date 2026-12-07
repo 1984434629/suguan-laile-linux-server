@@ -1,0 +1,76 @@
+
+daozhang.png
+size: 143,203
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jian
+  rotate: false
+  xy: 2, 120
+  size: 88, 81
+  orig: 88, 81
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 58
+  size: 60, 76
+  orig: 60, 76
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 2, 9
+  size: 47, 62
+  orig: 47, 62
+  offset: 0, 0
+  index: -1
+xiao
+  rotate: false
+  xy: 90, 53
+  size: 48, 61
+  orig: 48, 61
+  offset: 0, 0
+  index: -1
+yanjing1
+  rotate: true
+  xy: 80, 93
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+yanjing2
+  rotate: true
+  xy: 80, 66
+  size: 25, 8
+  orig: 25, 8
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: false
+  xy: 66, 13
+  size: 22, 43
+  orig: 22, 43
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 90, 24
+  size: 27, 51
+  orig: 27, 51
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 90, 2
+  size: 20, 43
+  orig: 20, 43
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 92, 116
+  size: 44, 85
+  orig: 44, 85
+  offset: 0, 0
+  index: -1

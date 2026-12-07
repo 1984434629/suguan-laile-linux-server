@@ -1,0 +1,13 @@
+
+monster_die.png
+size: 74,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+linghun
+  rotate: false
+  xy: 2, 2
+  size: 70, 120
+  orig: 70, 120
+  offset: 0, 0
+  index: -1

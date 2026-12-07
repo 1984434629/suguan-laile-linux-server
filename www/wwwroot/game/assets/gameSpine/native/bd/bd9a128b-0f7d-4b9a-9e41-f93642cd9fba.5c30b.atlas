@@ -1,0 +1,41 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian
+ rotate: false
+ xy: 577, 557
+ size: 58, 58
+ orig: 66, 64
+ offset: 3, 4
+ index: -1
+heiquan
+ rotate: false
+ xy: 719, 47
+ size: 31, 31
+ orig: 32, 32
+ offset: 1, 0
+ index: -1
+heiquan2
+ rotate: false
+ xy: 645, 549
+ size: 61, 58
+ orig: 64, 64
+ offset: 1, 2
+ index: -1
+quan1
+ rotate: false
+ xy: 92, 578
+ size: 56, 55
+ orig: 64, 64
+ offset: 5, 6
+ index: -1
+quan2
+ rotate: false
+ xy: 243, 608
+ size: 52, 50
+ orig: 64, 64
+ offset: 5, 7
+ index: -1

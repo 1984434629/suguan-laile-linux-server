@@ -1,0 +1,97 @@
+
+boss1.png
+size: 649,263
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+n_0
+  rotate: false
+  xy: 242, 111
+  size: 144, 150
+  orig: 146, 152
+  offset: 1, 1
+  index: -1
+n_1
+  rotate: false
+  xy: 565, 2
+  size: 46, 46
+  orig: 48, 48
+  offset: 1, 1
+  index: -1
+n_10
+  rotate: true
+  xy: 575, 50
+  size: 96, 66
+  orig: 98, 68
+  offset: 1, 1
+  index: -1
+n_11
+  rotate: false
+  xy: 459, 9
+  size: 51, 68
+  orig: 53, 70
+  offset: 1, 1
+  index: -1
+n_12
+  rotate: false
+  xy: 512, 9
+  size: 51, 68
+  orig: 53, 70
+  offset: 1, 1
+  index: -1
+n_2
+  rotate: true
+  xy: 459, 79
+  size: 95, 114
+  orig: 97, 116
+  offset: 1, 1
+  index: -1
+n_3
+  rotate: false
+  xy: 2, 3
+  size: 238, 258
+  orig: 238, 258
+  offset: 0, 0
+  index: -1
+n_4
+  rotate: false
+  xy: 388, 135
+  size: 69, 126
+  orig: 71, 128
+  offset: 1, 1
+  index: -1
+n_5
+  rotate: true
+  xy: 459, 176
+  size: 85, 116
+  orig: 87, 118
+  offset: 1, 1
+  index: -1
+n_6
+  rotate: false
+  xy: 242, 4
+  size: 84, 105
+  orig: 86, 107
+  offset: 1, 1
+  index: -1
+n_7
+  rotate: false
+  xy: 396, 13
+  size: 61, 120
+  orig: 63, 122
+  offset: 1, 1
+  index: -1
+n_8
+  rotate: false
+  xy: 577, 148
+  size: 70, 113
+  orig: 72, 115
+  offset: 1, 1
+  index: -1
+n_9
+  rotate: true
+  xy: 328, 13
+  size: 96, 66
+  orig: 98, 68
+  offset: 1, 1
+  index: -1

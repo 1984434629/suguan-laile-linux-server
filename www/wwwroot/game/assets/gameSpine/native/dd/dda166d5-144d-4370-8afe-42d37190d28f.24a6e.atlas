@@ -1,0 +1,34 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dianguang2
+ rotate: false
+ xy: 177, 1158
+ size: 53, 53
+ orig: 64, 64
+ offset: 5, 6
+ index: -1
+kuang12
+ rotate: false
+ xy: 1307, 626
+ size: 153, 153
+ orig: 285, 285
+ offset: 62, 66
+ index: -1
+kuangdi
+ rotate: false
+ xy: 395, 800
+ size: 117, 111
+ orig: 285, 285
+ offset: 80, 85
+ index: -1
+pianguang
+ rotate: false
+ xy: 1209, 1042
+ size: 110, 69
+ orig: 110, 72
+ offset: 0, 0
+ index: -1

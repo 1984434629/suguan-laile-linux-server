@@ -1,0 +1,20 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+ rotate: false
+ xy: 750, 0
+ size: 14, 21
+ orig: 16, 23
+ offset: 1, 1
+ index: -1
+shuihu
+ rotate: false
+ xy: 0, 541
+ size: 88, 74
+ orig: 90, 76
+ offset: 1, 1
+ index: -1

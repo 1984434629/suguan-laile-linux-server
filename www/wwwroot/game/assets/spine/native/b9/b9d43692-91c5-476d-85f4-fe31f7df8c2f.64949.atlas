@@ -1,0 +1,13 @@
+
+monster_bullet_2.png
+size: 97,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+monster_bullet_2
+  rotate: false
+  xy: 2, 2
+  size: 93, 92
+  orig: 94, 95
+  offset: 0, 1
+  index: -1

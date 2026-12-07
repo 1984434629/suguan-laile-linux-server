@@ -1,0 +1,55 @@
+
+boss7.png
+size: 220,170
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5
+  rotate: false
+  xy: 95, 12
+  size: 50, 62
+  orig: 52, 64
+  offset: 1, 1
+  index: -1
+55
+  rotate: false
+  xy: 2, 2
+  size: 91, 166
+  orig: 91, 166
+  offset: 0, 0
+  index: -1
+555
+  rotate: false
+  xy: 95, 76
+  size: 45, 92
+  orig: 53, 100
+  offset: 0, 8
+  index: -1
+5555
+  rotate: false
+  xy: 142, 91
+  size: 42, 77
+  orig: 42, 97
+  offset: 0, 20
+  index: -1
+55555
+  rotate: false
+  xy: 186, 81
+  size: 32, 87
+  orig: 32, 87
+  offset: 0, 0
+  index: -1
+555555
+  rotate: false
+  xy: 147, 2
+  size: 32, 87
+  orig: 32, 87
+  offset: 0, 0
+  index: -1
+5555555
+  rotate: false
+  xy: 181, 45
+  size: 37, 34
+  orig: 39, 36
+  offset: 1, 1
+  index: -1

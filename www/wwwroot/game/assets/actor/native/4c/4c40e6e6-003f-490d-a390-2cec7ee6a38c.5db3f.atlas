@@ -1,0 +1,76 @@
+
+20.png
+size: 108,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1biaoqing1
+  rotate: false
+  xy: 2, 2
+  size: 27, 13
+  orig: 29, 15
+  offset: 1, 1
+  index: -1
+1biaoqing2
+  rotate: false
+  xy: 31, 3
+  size: 27, 12
+  orig: 29, 14
+  offset: 1, 1
+  index: -1
+1biaoqing3
+  rotate: true
+  xy: 79, 17
+  size: 25, 12
+  orig: 27, 14
+  offset: 1, 1
+  index: -1
+1shenti
+  rotate: false
+  xy: 2, 36
+  size: 44, 54
+  orig: 44, 54
+  offset: 0, 0
+  index: -1
+1shouyou
+  rotate: false
+  xy: 67, 94
+  size: 39, 46
+  orig: 39, 46
+  offset: 0, 0
+  index: -1
+1shouzuo
+  rotate: false
+  xy: 48, 44
+  size: 38, 46
+  orig: 38, 46
+  offset: 0, 0
+  index: -1
+1tou
+  rotate: false
+  xy: 2, 92
+  size: 63, 48
+  orig: 65, 50
+  offset: 1, 1
+  index: -1
+1tuiyou
+  rotate: false
+  xy: 88, 54
+  size: 16, 38
+  orig: 16, 38
+  offset: 0, 0
+  index: -1
+1tuizuo
+  rotate: true
+  xy: 2, 17
+  size: 17, 38
+  orig: 17, 38
+  offset: 0, 0
+  index: -1
+bitipao
+  rotate: false
+  xy: 48, 17
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1

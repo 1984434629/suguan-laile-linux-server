@@ -1,0 +1,41 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hei
+ rotate: true
+ xy: 641, 273
+ size: 53, 136
+ orig: 58, 143
+ offset: 3, 3
+ index: -1
+jiantou
+ rotate: true
+ xy: 1277, 906
+ size: 47, 166
+ orig: 65, 190
+ offset: 9, 10
+ index: -1
+xiantiao3
+ rotate: false
+ xy: 1160, 665
+ size: 128, 128
+ orig: 128, 128
+ offset: 0, 0
+ index: -1
+xiantiao4
+ rotate: true
+ xy: 485, 363
+ size: 20, 127
+ orig: 128, 128
+ offset: 56, 0
+ index: -1
+yell
+ rotate: false
+ xy: 927, 1096
+ size: 64, 64
+ orig: 64, 64
+ offset: 0, 0
+ index: -1

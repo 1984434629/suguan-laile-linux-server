@@ -1,0 +1,13 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quantou2
+ rotate: false
+ xy: 108, 437
+ size: 66, 72
+ orig: 100, 100
+ offset: 20, 21
+ index: -1

@@ -1,0 +1,104 @@
+
+stone1.png
+size: 247,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xhm_0
+  rotate: true
+  xy: 140, 42
+  size: 60, 57
+  orig: 60, 57
+  offset: 0, 0
+  index: -1
+xhm_1
+  rotate: false
+  xy: 82, 44
+  size: 56, 225
+  orig: 58, 227
+  offset: 1, 1
+  index: -1
+xhm_10
+  rotate: true
+  xy: 34, 2
+  size: 40, 54
+  orig: 42, 56
+  offset: 1, 1
+  index: -1
+xhm_11
+  rotate: false
+  xy: 2, 2
+  size: 30, 41
+  orig: 34, 49
+  offset: 1, 7
+  index: -1
+xhm_12
+  rotate: false
+  xy: 197, 131
+  size: 48, 51
+  orig: 50, 53
+  offset: 1, 1
+  index: -1
+xhm_13
+  rotate: true
+  xy: 199, 41
+  size: 33, 44
+  orig: 35, 52
+  offset: 1, 7
+  index: -1
+xhm_14
+  rotate: false
+  xy: 2, 45
+  size: 78, 224
+  orig: 80, 226
+  offset: 1, 1
+  index: -1
+xhm_2
+  rotate: true
+  xy: 90, 2
+  size: 40, 28
+  orig: 42, 30
+  offset: 1, 1
+  index: -1
+xhm_3
+  rotate: false
+  xy: 120, 2
+  size: 47, 38
+  orig: 49, 40
+  offset: 1, 1
+  index: -1
+xhm_4
+  rotate: false
+  xy: 169, 2
+  size: 50, 37
+  orig: 50, 39
+  offset: 0, 2
+  index: -1
+xhm_6
+  rotate: true
+  xy: 221, 10
+  size: 29, 18
+  orig: 31, 20
+  offset: 1, 1
+  index: -1
+xhm_7
+  rotate: false
+  xy: 140, 184
+  size: 105, 85
+  orig: 109, 87
+  offset: 2, 1
+  index: -1
+xhm_8
+  rotate: false
+  xy: 140, 104
+  size: 55, 78
+  orig: 55, 78
+  offset: 0, 0
+  index: -1
+xhm_9
+  rotate: false
+  xy: 199, 76
+  size: 40, 53
+  orig: 40, 53
+  offset: 0, 0
+  index: -1

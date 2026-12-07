@@ -1,0 +1,41 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongneng
+ rotate: true
+ xy: 395, 728
+ size: 65, 80
+ orig: 80, 93
+ offset: 7, 7
+ index: -1
+dtdian1
+ rotate: true
+ xy: 0, 1022
+ size: 93, 89
+ orig: 100, 100
+ offset: 2, 3
+ index: -1
+dtdian2
+ rotate: false
+ xy: 696, 1039
+ size: 85, 95
+ orig: 100, 100
+ offset: 9, 5
+ index: -1
+dtdian3
+ rotate: false
+ xy: 723, 935
+ size: 96, 100
+ orig: 100, 100
+ offset: 0, 0
+ index: -1
+guagnxina
+ rotate: true
+ xy: 573, 387
+ size: 25, 48
+ orig: 32, 62
+ offset: 4, 10
+ index: -1

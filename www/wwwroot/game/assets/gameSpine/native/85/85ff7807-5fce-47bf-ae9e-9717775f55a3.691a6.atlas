@@ -1,0 +1,20 @@
+
+packed.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang1
+ rotate: false
+ xy: 858, 582
+ size: 99, 99
+ orig: 103, 102
+ offset: 1, 1
+ index: -1
+guang2
+ rotate: false
+ xy: 649, 570
+ size: 102, 98
+ orig: 110, 101
+ offset: 6, 0
+ index: -1

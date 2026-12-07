@@ -1,0 +1,20 @@
+
+guide_finger.png
+size: 489,211
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 407, 207
+  orig: 411, 213
+  offset: 2, 3
+  index: -1
+finger01
+  rotate: false
+  xy: 411, 123
+  size: 76, 86
+  orig: 90, 122
+  offset: 4, 21
+  index: -1

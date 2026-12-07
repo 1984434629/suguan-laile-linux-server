@@ -1,0 +1,48 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian
+ rotate: false
+ xy: 1504, 1080
+ size: 28, 28
+ orig: 33, 33
+ offset: 3, 2
+ index: -1
+diandian_05
+ rotate: false
+ xy: 900, 651
+ size: 125, 139
+ orig: 166, 205
+ offset: 25, 27
+ index: -1
+diandian_06
+ rotate: true
+ xy: 1415, 783
+ size: 118, 116
+ orig: 154, 205
+ offset: 7, 42
+ index: -1
+diandian_07
+ rotate: true
+ xy: 494, 917
+ size: 98, 104
+ orig: 154, 205
+ offset: 27, 56
+ index: -1
+tihuan
+ rotate: false
+ xy: 1518, 231
+ size: 10, 10
+ orig: 10, 10
+ offset: 0, 0
+ index: -1
+yanwu
+ rotate: false
+ xy: 1285, 0
+ size: 235, 227
+ orig: 256, 256
+ offset: 9, 10
+ index: -1

@@ -1,0 +1,48 @@
+
+boss5.png
+size: 147,197
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao
+  rotate: false
+  xy: 95, 112
+  size: 39, 83
+  orig: 39, 83
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 63, 6
+  size: 34, 82
+  orig: 36, 82
+  offset: 0, 0
+  index: -1
+shou
+  rotate: true
+  xy: 84, 42
+  size: 68, 59
+  orig: 68, 59
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 2, 2
+  size: 64, 59
+  orig: 64, 59
+  offset: 0, 0
+  index: -1
+st
+  rotate: true
+  xy: 2, 68
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+t
+  rotate: false
+  xy: 2, 130
+  size: 91, 65
+  orig: 93, 87
+  offset: 1, 21
+  index: -1

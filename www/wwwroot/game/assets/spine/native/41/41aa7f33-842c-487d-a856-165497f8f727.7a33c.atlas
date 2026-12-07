@@ -1,0 +1,48 @@
+
+blast_1.png
+size: 698,127
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 656, 81
+  size: 44, 40
+  orig: 47, 43
+  offset: 1, 2
+  index: -1
+2
+  rotate: false
+  xy: 273, 9
+  size: 129, 116
+  orig: 132, 118
+  offset: 1, 1
+  index: -1
+3
+  rotate: false
+  xy: 136, 6
+  size: 135, 119
+  orig: 139, 121
+  offset: 2, 1
+  index: -1
+4
+  rotate: false
+  xy: 2, 2
+  size: 132, 123
+  orig: 136, 126
+  offset: 2, 2
+  index: -1
+5
+  rotate: true
+  xy: 531, 3
+  size: 122, 123
+  orig: 126, 126
+  offset: 2, 1
+  index: -1
+6
+  rotate: true
+  xy: 404, 7
+  size: 118, 125
+  orig: 120, 129
+  offset: 1, 2
+  index: -1

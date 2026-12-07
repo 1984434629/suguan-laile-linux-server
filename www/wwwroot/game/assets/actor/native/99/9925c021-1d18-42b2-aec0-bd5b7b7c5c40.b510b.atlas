@@ -1,0 +1,48 @@
+
+boss14.png
+size: 166,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 106, 85
+  size: 101, 58
+  orig: 104, 60
+  offset: 2, 1
+  index: -1
+11
+  rotate: false
+  xy: 106, 22
+  size: 28, 61
+  orig: 28, 61
+  offset: 0, 0
+  index: -1
+111
+  rotate: false
+  xy: 136, 5
+  size: 25, 78
+  orig: 25, 78
+  offset: 0, 0
+  index: -1
+1111
+  rotate: true
+  xy: 2, 2
+  size: 25, 78
+  orig: 25, 78
+  offset: 0, 0
+  index: -1
+11111
+  rotate: true
+  xy: 2, 108
+  size: 78, 102
+  orig: 78, 102
+  offset: 0, 0
+  index: -1
+111111
+  rotate: true
+  xy: 2, 29
+  size: 77, 102
+  orig: 77, 102
+  offset: 0, 0
+  index: -1

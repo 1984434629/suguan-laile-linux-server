@@ -1,0 +1,83 @@
+
+8.png
+size: 201,151
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bitipao
+  rotate: true
+  xy: 139, 13
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+y1
+  rotate: true
+  xy: 139, 44
+  size: 33, 24
+  orig: 35, 26
+  offset: 1, 1
+  index: -1
+y11
+  rotate: true
+  xy: 165, 45
+  size: 33, 24
+  orig: 35, 26
+  offset: 1, 1
+  index: -1
+y111
+  rotate: false
+  xy: 101, 79
+  size: 52, 70
+  orig: 56, 72
+  offset: 3, 1
+  index: -1
+y1111
+  rotate: true
+  xy: 2, 6
+  size: 56, 78
+  orig: 56, 78
+  offset: 0, 0
+  index: -1
+y11111
+  rotate: true
+  xy: 155, 117
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+y111111
+  rotate: true
+  xy: 155, 80
+  size: 35, 42
+  orig: 35, 42
+  offset: 0, 0
+  index: -1
+y1111111
+  rotate: false
+  xy: 82, 2
+  size: 28, 60
+  orig: 28, 60
+  offset: 0, 0
+  index: -1
+y11111111
+  rotate: false
+  xy: 112, 16
+  size: 25, 61
+  orig: 25, 61
+  offset: 0, 0
+  index: -1
+y1112222
+  rotate: false
+  xy: 166, 19
+  size: 33, 24
+  orig: 35, 26
+  offset: 1, 1
+  index: -1
+y2222
+  rotate: false
+  xy: 2, 64
+  size: 97, 85
+  orig: 99, 87
+  offset: 1, 1
+  index: -1

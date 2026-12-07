@@ -1,0 +1,34 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/xtdian1
+ rotate: true
+ xy: 243, 545
+ size: 59, 63
+ orig: 100, 100
+ offset: 19, 29
+ index: -1
+images/xtdian2
+ rotate: true
+ xy: 176, 545
+ size: 61, 63
+ orig: 100, 100
+ offset: 22, 28
+ index: -1
+images/xtdian3
+ rotate: true
+ xy: 108, 513
+ size: 61, 64
+ orig: 100, 100
+ offset: 22, 31
+ index: -1
+images/xtdian4
+ rotate: true
+ xy: 439, 595
+ size: 55, 54
+ orig: 100, 100
+ offset: 24, 30
+ index: -1

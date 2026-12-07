@@ -1,0 +1,41 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+battleAttackSkill_20001
+ rotate: false
+ xy: 1464, 733
+ size: 66, 44
+ orig: 66, 44
+ offset: 0, 0
+ index: -1
+battleAttackSkill_20002
+ rotate: true
+ xy: 481, 1117
+ size: 64, 44
+ orig: 66, 44
+ offset: 1, 0
+ index: -1
+battleAttackSkill_20003
+ rotate: true
+ xy: 1257, 1115
+ size: 66, 44
+ orig: 66, 44
+ offset: 0, 0
+ index: -1
+battleAttackSkill_20004
+ rotate: false
+ xy: 1447, 906
+ size: 66, 43
+ orig: 66, 44
+ offset: 0, 0
+ index: -1
+yuandian
+ rotate: false
+ xy: 706, 250
+ size: 17, 17
+ orig: 27, 27
+ offset: 5, 5
+ index: -1

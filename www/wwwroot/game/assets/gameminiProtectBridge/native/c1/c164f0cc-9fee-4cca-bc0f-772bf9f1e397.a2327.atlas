@@ -1,0 +1,153 @@
+
+Ghost_5.png
+size: 345,54
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiaoyou
+  rotate: false
+  xy: 250, 5
+  size: 16, 10
+  orig: 18, 12
+  offset: 1, 1
+  index: -1
+jiaozuo
+  rotate: true
+  xy: 335, 34
+  size: 18, 8
+  orig: 20, 10
+  offset: 1, 1
+  index: -1
+shenti
+  rotate: true
+  xy: 142, 16
+  size: 36, 55
+  orig: 38, 57
+  offset: 1, 1
+  index: -1
+shouyou1
+  rotate: false
+  xy: 254, 20
+  size: 23, 32
+  orig: 25, 34
+  offset: 1, 1
+  index: -1
+shouyou2
+  rotate: true
+  xy: 210, 2
+  size: 13, 16
+  orig: 15, 18
+  offset: 1, 1
+  index: -1
+shouyou3
+  rotate: true
+  xy: 268, 2
+  size: 16, 17
+  orig: 18, 19
+  offset: 1, 1
+  index: -1
+shouzuo1
+  rotate: false
+  xy: 229, 17
+  size: 23, 35
+  orig: 25, 37
+  offset: 1, 1
+  index: -1
+shouzuo2
+  rotate: false
+  xy: 199, 17
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 81, 3
+  size: 59, 49
+  orig: 61, 51
+  offset: 1, 1
+  index: -1
+touying
+  rotate: false
+  xy: 2, 3
+  size: 77, 49
+  orig: 116, 92
+  offset: 24, 20
+  index: -1
+tudou1
+  rotate: false
+  xy: 237, 4
+  size: 11, 11
+  orig: 13, 13
+  offset: 1, 1
+  index: -1
+tudou2
+  rotate: false
+  xy: 320, 9
+  size: 15, 15
+  orig: 17, 17
+  offset: 1, 1
+  index: -1
+tudou3
+  rotate: false
+  xy: 279, 26
+  size: 54, 26
+  orig: 56, 28
+  offset: 1, 1
+  index: -1
+tuiyou1
+  rotate: true
+  xy: 162, 2
+  size: 12, 17
+  orig: 14, 19
+  offset: 1, 1
+  index: -1
+tuiyou2
+  rotate: true
+  xy: 304, 7
+  size: 17, 14
+  orig: 19, 16
+  offset: 1, 1
+  index: -1
+tuizuo1
+  rotate: true
+  xy: 142, 2
+  size: 12, 18
+  orig: 14, 20
+  offset: 1, 1
+  index: -1
+tuizuo2
+  rotate: true
+  xy: 287, 7
+  size: 17, 15
+  orig: 19, 17
+  offset: 1, 1
+  index: -1
+yankuang
+  rotate: false
+  xy: 181, 3
+  size: 27, 11
+  orig: 29, 13
+  offset: 1, 1
+  index: -1
+yanzhuyou
+  rotate: true
+  xy: 279, 20
+  size: 4, 5
+  orig: 6, 7
+  offset: 1, 1
+  index: -1
+yanzuzuo
+  rotate: true
+  xy: 335, 27
+  size: 5, 6
+  orig: 7, 8
+  offset: 1, 1
+  index: -1
+zui
+  rotate: true
+  xy: 228, 2
+  size: 13, 7
+  orig: 15, 9
+  offset: 1, 1
+  index: -1

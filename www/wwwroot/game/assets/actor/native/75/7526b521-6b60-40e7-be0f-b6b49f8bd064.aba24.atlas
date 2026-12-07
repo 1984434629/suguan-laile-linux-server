@@ -1,0 +1,62 @@
+
+15.png
+size: 90,157
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b
+  rotate: false
+  xy: 45, 2
+  size: 39, 4
+  orig: 41, 6
+  offset: 1, 1
+  index: -1
+s
+  rotate: false
+  xy: 64, 107
+  size: 24, 48
+  orig: 24, 48
+  offset: 0, 0
+  index: -1
+s1
+  rotate: false
+  xy: 43, 33
+  size: 23, 53
+  orig: 23, 64
+  offset: 0, 11
+  index: -1
+st
+  rotate: false
+  xy: 2, 19
+  size: 39, 67
+  orig: 39, 67
+  offset: 0, 0
+  index: -1
+t1
+  rotate: false
+  xy: 68, 61
+  size: 20, 44
+  orig: 26, 44
+  offset: 0, 0
+  index: -1
+tui
+  rotate: true
+  xy: 45, 8
+  size: 23, 43
+  orig: 23, 43
+  offset: 0, 0
+  index: -1
+x
+  rotate: false
+  xy: 2, 88
+  size: 60, 67
+  orig: 62, 69
+  offset: 1, 1
+  index: -1
+z
+  rotate: false
+  xy: 2, 6
+  size: 41, 11
+  orig: 43, 13
+  offset: 1, 1
+  index: -1

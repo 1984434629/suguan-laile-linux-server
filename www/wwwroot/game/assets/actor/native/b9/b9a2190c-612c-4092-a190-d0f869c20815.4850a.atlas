@@ -1,0 +1,48 @@
+
+boss4.png
+size: 154,150
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiao
+  rotate: true
+  xy: 83, 34
+  size: 33, 59
+  orig: 33, 59
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 83, 6
+  size: 26, 56
+  orig: 26, 56
+  offset: 0, 0
+  index: -1
+shou
+  rotate: true
+  xy: 92, 69
+  size: 37, 57
+  orig: 37, 57
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 92, 108
+  size: 40, 60
+  orig: 40, 60
+  offset: 0, 0
+  index: -1
+st
+  rotate: false
+  xy: 2, 2
+  size: 79, 74
+  orig: 79, 76
+  offset: 0, 0
+  index: -1
+t
+  rotate: false
+  xy: 2, 78
+  size: 88, 70
+  orig: 90, 72
+  offset: 1, 1
+  index: -1

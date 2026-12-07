@@ -1,0 +1,111 @@
+
+bajie.png
+size: 223,645
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bajie_0
+  rotate: true
+  xy: 121, 158
+  size: 46, 12
+  orig: 48, 14
+  offset: 1, 1
+  index: -1
+bajie_1
+  rotate: true
+  xy: 146, 214
+  size: 137, 73
+  orig: 139, 75
+  offset: 1, 1
+  index: -1
+bajie_10
+  rotate: true
+  xy: 120, 11
+  size: 52, 78
+  orig: 52, 78
+  offset: 0, 0
+  index: -1
+bajie_11
+  rotate: true
+  xy: 2, 93
+  size: 66, 117
+  orig: 66, 117
+  offset: 0, 0
+  index: -1
+bajie_12
+  rotate: true
+  xy: 2, 161
+  size: 69, 117
+  orig: 69, 117
+  offset: 0, 0
+  index: -1
+bajie_2
+  rotate: true
+  xy: 93, 50
+  size: 41, 25
+  orig: 43, 27
+  offset: 1, 1
+  index: -1
+bajie_3
+  rotate: true
+  xy: 43, 2
+  size: 30, 36
+  orig: 30, 36
+  offset: 0, 0
+  index: -1
+bajie_4
+  rotate: true
+  xy: 2, 4
+  size: 28, 39
+  orig: 28, 39
+  offset: 0, 0
+  index: -1
+bajie_5
+  rotate: false
+  xy: 2, 34
+  size: 89, 57
+  orig: 91, 59
+  offset: 1, 1
+  index: -1
+bajie_6
+  rotate: false
+  xy: 121, 65
+  size: 96, 91
+  orig: 96, 91
+  offset: 0, 0
+  index: -1
+bajie_7
+  rotate: false
+  xy: 121, 206
+  size: 20, 24
+  orig: 22, 26
+  offset: 1, 1
+  index: -1
+bajie_8
+  rotate: true
+  xy: 2, 232
+  size: 119, 142
+  orig: 121, 144
+  offset: 1, 1
+  index: -1
+bajie_9
+  rotate: true
+  xy: 143, 160
+  size: 52, 78
+  orig: 52, 78
+  offset: 0, 0
+  index: -1
+bitipao
+  rotate: true
+  xy: 93, 19
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+cy
+  rotate: false
+  xy: 2, 353
+  size: 218, 290
+  orig: 222, 292
+  offset: 1, 1
+  index: -1

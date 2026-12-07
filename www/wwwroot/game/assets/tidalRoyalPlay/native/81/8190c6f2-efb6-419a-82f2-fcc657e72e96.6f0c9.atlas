@@ -1,0 +1,97 @@
+
+spirit_back.png
+size: 72,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+l_0
+  rotate: false
+  xy: 48, 53
+  size: 22, 23
+  orig: 24, 25
+  offset: 1, 1
+  index: -1
+l_1
+  rotate: true
+  xy: 23, 49
+  size: 27, 23
+  orig: 29, 25
+  offset: 1, 1
+  index: -1
+l_10
+  rotate: false
+  xy: 57, 22
+  size: 10, 13
+  orig: 11, 14
+  offset: 1, 1
+  index: -1
+l_11
+  rotate: false
+  xy: 57, 37
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+l_12
+  rotate: false
+  xy: 2, 2
+  size: 20, 8
+  orig: 22, 10
+  offset: 1, 1
+  index: -1
+l_2
+  rotate: false
+  xy: 2, 12
+  size: 15, 31
+  orig: 15, 31
+  offset: 0, 0
+  index: -1
+l_3
+  rotate: false
+  xy: 19, 12
+  size: 15, 31
+  orig: 15, 31
+  offset: 0, 0
+  index: -1
+l_4
+  rotate: false
+  xy: 36, 22
+  size: 19, 25
+  orig: 19, 25
+  offset: 0, 0
+  index: -1
+l_5
+  rotate: true
+  xy: 38, 2
+  size: 8, 11
+  orig: 10, 13
+  offset: 1, 1
+  index: -1
+l_6
+  rotate: true
+  xy: 24, 2
+  size: 8, 12
+  orig: 10, 14
+  offset: 1, 1
+  index: -1
+l_7
+  rotate: true
+  xy: 50, 13
+  size: 7, 11
+  orig: 9, 13
+  offset: 1, 1
+  index: -1
+l_8
+  rotate: true
+  xy: 36, 12
+  size: 8, 12
+  orig: 10, 14
+  offset: 1, 1
+  index: -1
+l_9
+  rotate: true
+  xy: 2, 45
+  size: 31, 19
+  orig: 33, 21
+  offset: 1, 1
+  index: -1

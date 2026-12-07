@@ -1,0 +1,76 @@
+
+11.png
+size: 267,82
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 109, 2
+  size: 29, 21
+  orig: 31, 23
+  offset: 1, 1
+  index: -1
+11
+  rotate: false
+  xy: 189, 48
+  size: 42, 32
+  orig: 44, 35
+  offset: 1, 2
+  index: -1
+111
+  rotate: true
+  xy: 233, 38
+  size: 42, 32
+  orig: 44, 35
+  offset: 1, 2
+  index: -1
+1111
+  rotate: false
+  xy: 109, 25
+  size: 78, 55
+  orig: 80, 57
+  offset: 1, 1
+  index: -1
+11111
+  rotate: true
+  xy: 197, 5
+  size: 18, 26
+  orig: 22, 29
+  offset: 2, 2
+  index: -1
+2
+  rotate: true
+  xy: 2, 7
+  size: 73, 105
+  orig: 73, 105
+  offset: 0, 0
+  index: -1
+22
+  rotate: true
+  xy: 189, 25
+  size: 21, 31
+  orig: 22, 31
+  offset: 1, 0
+  index: -1
+222
+  rotate: true
+  xy: 140, 2
+  size: 21, 28
+  orig: 21, 28
+  offset: 0, 0
+  index: -1
+2222
+  rotate: true
+  xy: 170, 3
+  size: 20, 25
+  orig: 22, 28
+  offset: 1, 1
+  index: -1
+bitipao
+  rotate: false
+  xy: 225, 11
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1

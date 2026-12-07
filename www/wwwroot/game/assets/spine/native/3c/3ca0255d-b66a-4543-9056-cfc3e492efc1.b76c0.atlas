@@ -1,0 +1,20 @@
+
+shouzhi.png
+size: 381,211
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shoudian
+  rotate: false
+  xy: 2, 2
+  size: 207, 207
+  orig: 211, 211
+  offset: 2, 2
+  index: -1
+shouzhi
+  rotate: false
+  xy: 211, 21
+  size: 168, 188
+  orig: 168, 188
+  offset: 0, 0
+  index: -1

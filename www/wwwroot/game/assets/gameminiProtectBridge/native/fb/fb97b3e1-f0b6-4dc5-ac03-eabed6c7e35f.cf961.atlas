@@ -1,0 +1,111 @@
+
+Ghost_boss_2.png
+size: 672,236
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+m_0
+  rotate: true
+  xy: 476, 25
+  size: 102, 73
+  orig: 104, 76
+  offset: 1, 1
+  index: -1
+m_1
+  rotate: true
+  xy: 615, 72
+  size: 27, 50
+  orig: 29, 52
+  offset: 1, 1
+  index: -1
+m_10
+  rotate: false
+  xy: 551, 11
+  size: 62, 88
+  orig: 64, 90
+  offset: 1, 1
+  index: -1
+m_11
+  rotate: true
+  xy: 200, 98
+  size: 136, 97
+  orig: 136, 97
+  offset: 0, 0
+  index: -1
+m_12
+  rotate: true
+  xy: 200, 3
+  size: 93, 88
+  orig: 93, 88
+  offset: 0, 0
+  index: -1
+m_13
+  rotate: false
+  xy: 512, 134
+  size: 56, 100
+  orig: 56, 100
+  offset: 0, 0
+  index: -1
+m_14
+  rotate: true
+  xy: 570, 178
+  size: 56, 100
+  orig: 56, 100
+  offset: 0, 0
+  index: -1
+m_2
+  rotate: true
+  xy: 615, 43
+  size: 27, 50
+  orig: 29, 52
+  offset: 1, 1
+  index: -1
+m_3
+  rotate: true
+  xy: 570, 101
+  size: 75, 99
+  orig: 77, 101
+  offset: 1, 1
+  index: -1
+m_4
+  rotate: false
+  xy: 2, 2
+  size: 196, 232
+  orig: 196, 232
+  offset: 0, 0
+  index: -1
+m_5
+  rotate: false
+  xy: 377, 113
+  size: 68, 121
+  orig: 70, 123
+  offset: 1, 1
+  index: -1
+m_6
+  rotate: false
+  xy: 447, 129
+  size: 63, 105
+  orig: 65, 107
+  offset: 1, 1
+  index: -1
+m_7
+  rotate: false
+  xy: 402, 2
+  size: 72, 109
+  orig: 74, 111
+  offset: 1, 1
+  index: -1
+m_8
+  rotate: true
+  xy: 290, 6
+  size: 90, 110
+  orig: 92, 112
+  offset: 1, 1
+  index: -1
+m_9
+  rotate: false
+  xy: 299, 101
+  size: 76, 133
+  orig: 78, 135
+  offset: 1, 1
+  index: -1

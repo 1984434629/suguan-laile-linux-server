@@ -1,0 +1,27 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dian_04
+ rotate: false
+ xy: 591, 1113
+ size: 59, 59
+ orig: 63, 61
+ offset: 1, 2
+ index: -1
+images/dian_07
+ rotate: false
+ xy: 415, 1110
+ size: 62, 59
+ orig: 63, 61
+ offset: 1, 2
+ index: -1
+images/dian_08
+ rotate: true
+ xy: 1199, 1115
+ size: 59, 54
+ orig: 63, 61
+ offset: 2, 4
+ index: -1

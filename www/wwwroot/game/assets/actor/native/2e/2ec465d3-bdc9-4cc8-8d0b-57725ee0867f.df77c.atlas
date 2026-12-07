@@ -1,0 +1,55 @@
+
+boss6.png
+size: 88,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: true
+  xy: 2, 165
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 2, 110
+  size: 53, 81
+  orig: 53, 81
+  offset: 0, 0
+  index: -1
+tui
+  rotate: false
+  xy: 2, 2
+  size: 83, 106
+  orig: 83, 106
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 2, 202
+  size: 27, 55
+  orig: 27, 55
+  offset: 0, 0
+  index: -1
+youshou1
+  rotate: false
+  xy: 59, 174
+  size: 27, 55
+  orig: 27, 55
+  offset: 0, 0
+  index: -1
+youshou2
+  rotate: true
+  xy: 39, 231
+  size: 19, 37
+  orig: 19, 37
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 2, 232
+  size: 18, 35
+  orig: 20, 37
+  offset: 1, 1
+  index: -1

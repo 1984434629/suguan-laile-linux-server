@@ -1,0 +1,41 @@
+
+boss12.png
+size: 143,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gb
+  rotate: false
+  xy: 72, 16
+  size: 69, 66
+  orig: 69, 66
+  offset: 0, 0
+  index: -1
+gb1
+  rotate: false
+  xy: 2, 2
+  size: 68, 80
+  orig: 68, 80
+  offset: 0, 0
+  index: -1
+lz
+  rotate: false
+  xy: 88, 110
+  size: 20, 57
+  orig: 22, 59
+  offset: 1, 1
+  index: -1
+st
+  rotate: false
+  xy: 2, 169
+  size: 137, 121
+  orig: 137, 121
+  offset: 0, 0
+  index: -1
+t
+  rotate: true
+  xy: 2, 84
+  size: 83, 84
+  orig: 85, 87
+  offset: 1, 2
+  index: -1

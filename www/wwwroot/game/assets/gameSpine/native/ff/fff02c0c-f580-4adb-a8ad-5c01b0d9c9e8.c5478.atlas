@@ -1,0 +1,13 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+secondaryweapon_27
+ rotate: false
+ xy: 387, 915
+ size: 103, 103
+ orig: 109, 301
+ offset: 4, 59
+ index: -1

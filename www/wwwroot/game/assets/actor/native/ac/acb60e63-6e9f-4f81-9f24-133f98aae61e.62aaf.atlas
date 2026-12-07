@@ -1,0 +1,97 @@
+
+waimaiyuan.png
+size: 94,235
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biyan
+  rotate: true
+  xy: 2, 146
+  size: 45, 57
+  orig: 45, 57
+  offset: 0, 0
+  index: -1
+daizi
+  rotate: false
+  xy: 2, 47
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 193
+  size: 40, 62
+  orig: 42, 62
+  offset: 0, 0
+  index: -1
+xiangzi
+  rotate: true
+  xy: 2, 2
+  size: 43, 35
+  orig: 43, 35
+  offset: 0, 0
+  index: -1
+youdatui
+  rotate: false
+  xy: 61, 91
+  size: 24, 44
+  orig: 25, 44
+  offset: 0, 0
+  index: -1
+youshangbi
+  rotate: true
+  xy: 66, 184
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+youxiaobi
+  rotate: false
+  xy: 61, 154
+  size: 29, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+youxiaotui
+  rotate: false
+  xy: 61, 25
+  size: 23, 40
+  orig: 24, 40
+  offset: 0, 0
+  index: -1
+zhengyan
+  rotate: true
+  xy: 2, 99
+  size: 45, 57
+  orig: 45, 57
+  offset: 0, 0
+  index: -1
+zuodatui
+  rotate: false
+  xy: 39, 4
+  size: 20, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+zuoshangbi
+  rotate: true
+  xy: 61, 137
+  size: 15, 29
+  orig: 17, 29
+  offset: 0, 0
+  index: -1
+zuoxiaobi
+  rotate: false
+  xy: 66, 208
+  size: 26, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1
+zuoxiaotui
+  rotate: true
+  xy: 54, 67
+  size: 22, 38
+  orig: 24, 38
+  offset: 0, 0
+  index: -1

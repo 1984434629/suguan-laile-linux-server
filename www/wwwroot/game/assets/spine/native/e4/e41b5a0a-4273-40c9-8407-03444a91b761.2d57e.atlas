@@ -1,0 +1,13 @@
+
+starTwinkle.png
+size: 51,51
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 47, 47
+  orig: 64, 76
+  offset: 8, 15
+  index: -1

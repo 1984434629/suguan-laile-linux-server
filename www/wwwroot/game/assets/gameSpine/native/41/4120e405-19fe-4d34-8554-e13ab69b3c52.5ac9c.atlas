@@ -1,0 +1,20 @@
+
+packed.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian1
+ rotate: false
+ xy: 612, 448
+ size: 137, 107
+ orig: 139, 109
+ offset: 1, 1
+ index: -1
+baodian2
+ rotate: false
+ xy: 165, 214
+ size: 184, 91
+ orig: 184, 92
+ offset: 0, 0
+ index: -1

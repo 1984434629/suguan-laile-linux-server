@@ -1,0 +1,20 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yunxuan1
+ rotate: true
+ xy: 497, 595
+ size: 55, 54
+ orig: 55, 55
+ offset: 0, 1
+ index: -1
+yunxuan3
+ rotate: false
+ xy: 339, 531
+ size: 96, 94
+ orig: 128, 128
+ offset: 19, 17
+ index: -1

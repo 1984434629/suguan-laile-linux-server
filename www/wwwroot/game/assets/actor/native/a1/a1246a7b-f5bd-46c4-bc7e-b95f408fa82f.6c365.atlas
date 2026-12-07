@@ -1,0 +1,104 @@
+
+libai.png
+size: 248,263
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bitipao
+  rotate: false
+  xy: 72, 157
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+lb_0
+  rotate: true
+  xy: 139, 157
+  size: 25, 11
+  orig: 27, 13
+  offset: 1, 1
+  index: -1
+lb_1
+  rotate: true
+  xy: 71, 15
+  size: 48, 13
+  orig: 50, 15
+  offset: 1, 1
+  index: -1
+lb_10
+  rotate: true
+  xy: 176, 15
+  size: 46, 54
+  orig: 46, 54
+  offset: 0, 0
+  index: -1
+lb_11
+  rotate: false
+  xy: 2, 154
+  size: 68, 107
+  orig: 68, 107
+  offset: 0, 0
+  index: -1
+lb_12
+  rotate: true
+  xy: 2, 2
+  size: 61, 67
+  orig: 63, 69
+  offset: 1, 1
+  index: -1
+lb_2
+  rotate: true
+  xy: 176, 63
+  size: 96, 70
+  orig: 98, 72
+  offset: 1, 1
+  index: -1
+lb_3
+  rotate: false
+  xy: 86, 12
+  size: 39, 37
+  orig: 41, 39
+  offset: 1, 1
+  index: -1
+lb_4
+  rotate: false
+  xy: 72, 184
+  size: 88, 77
+  orig: 88, 78
+  offset: 0, 1
+  index: -1
+lb_5
+  rotate: true
+  xy: 103, 161
+  size: 21, 34
+  orig: 23, 36
+  offset: 1, 1
+  index: -1
+lb_6
+  rotate: true
+  xy: 2, 65
+  size: 87, 95
+  orig: 89, 97
+  offset: 1, 1
+  index: -1
+lb_7
+  rotate: true
+  xy: 99, 51
+  size: 104, 75
+  orig: 104, 75
+  offset: 0, 0
+  index: -1
+lb_8
+  rotate: false
+  xy: 205, 162
+  size: 41, 99
+  orig: 41, 99
+  offset: 0, 0
+  index: -1
+lb_9
+  rotate: false
+  xy: 162, 161
+  size: 41, 100
+  orig: 41, 100
+  offset: 0, 0
+  index: -1

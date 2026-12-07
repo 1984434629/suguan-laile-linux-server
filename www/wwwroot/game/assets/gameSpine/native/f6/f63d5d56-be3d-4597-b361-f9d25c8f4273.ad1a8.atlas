@@ -1,0 +1,48 @@
+
+packed.png
+size: 512, 512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bingdian
+ rotate: false
+ xy: 392, 0
+ size: 104, 101
+ orig: 123, 120
+ offset: 10, 9
+ index: -1
+bingfangkuai
+ rotate: true
+ xy: 366, 310
+ size: 65, 72
+ orig: 65, 72
+ offset: 0, 0
+ index: -1
+bingguangdian
+ rotate: false
+ xy: 100, 217
+ size: 91, 89
+ orig: 93, 93
+ offset: 2, 4
+ index: -1
+bingquan
+ rotate: false
+ xy: 289, 295
+ size: 73, 72
+ orig: 76, 76
+ offset: 1, 2
+ index: -1
+bingtazuo
+ rotate: false
+ xy: 100, 144
+ size: 38, 46
+ orig: 40, 48
+ offset: 1, 1
+ index: -1
+bingwu
+ rotate: false
+ xy: 195, 217
+ size: 90, 90
+ orig: 93, 93
+ offset: 2, 2
+ index: -1

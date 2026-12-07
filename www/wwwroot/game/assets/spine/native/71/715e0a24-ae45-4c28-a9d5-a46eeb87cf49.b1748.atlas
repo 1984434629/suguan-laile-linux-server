@@ -1,0 +1,41 @@
+
+monster_bullet_4.png
+size: 1224,563
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 155, 2
+  size: 172, 1051
+  orig: 184, 1061
+  offset: 6, 5
+  index: -1
+10
+  rotate: true
+  xy: 2, 120
+  size: 219, 151
+  orig: 223, 158
+  offset: 2, 4
+  index: -1
+2
+  rotate: true
+  xy: 155, 176
+  size: 174, 1020
+  orig: 185, 1031
+  offset: 6, 5
+  index: -1
+7
+  rotate: true
+  xy: 154, 352
+  size: 209, 1068
+  orig: 213, 1074
+  offset: 2, 3
+  index: -1
+9
+  rotate: true
+  xy: 2, 341
+  size: 220, 150
+  orig: 225, 160
+  offset: 3, 5
+  index: -1

@@ -1,0 +1,76 @@
+
+open_chest1.png
+size: 1085,554
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangyun1
+  rotate: true
+  xy: 2, 212
+  size: 340, 273
+  orig: 368, 294
+  offset: 14, 10
+  index: -1
+guangyun2
+  rotate: false
+  xy: 665, 336
+  size: 324, 216
+  orig: 364, 295
+  offset: 15, 32
+  index: -1
+pianguang2
+  rotate: true
+  xy: 991, 358
+  size: 194, 92
+  orig: 199, 94
+  offset: 0, 0
+  index: -1
+xiangzi11
+  rotate: false
+  xy: 652, 95
+  size: 379, 226
+  orig: 381, 230
+  offset: 1, 3
+  index: -1
+xiangzi12
+  rotate: false
+  xy: 2, 5
+  size: 442, 205
+  orig: 444, 207
+  offset: 1, 1
+  index: -1
+xiangzi13
+  rotate: false
+  xy: 277, 323
+  size: 386, 229
+  orig: 389, 232
+  offset: 1, 1
+  index: -1
+xiangzi14
+  rotate: false
+  xy: 277, 216
+  size: 373, 105
+  orig: 376, 108
+  offset: 1, 1
+  index: -1
+xiangziquan
+  rotate: false
+  xy: 446, 32
+  size: 182, 182
+  orig: 184, 184
+  offset: 1, 1
+  index: -1
+xiangzitouying
+  rotate: false
+  xy: 630, 2
+  size: 322, 91
+  orig: 324, 93
+  offset: 1, 1
+  index: -1
+xingixng1
+  rotate: false
+  xy: 954, 3
+  size: 82, 90
+  orig: 93, 111
+  offset: 5, 15
+  index: -1

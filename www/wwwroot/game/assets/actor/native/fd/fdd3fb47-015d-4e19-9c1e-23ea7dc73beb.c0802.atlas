@@ -1,0 +1,76 @@
+
+1.png
+size: 159,93
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bitipao
+  rotate: true
+  xy: 131, 8
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+s
+  rotate: true
+  xy: 75, 2
+  size: 36, 54
+  orig: 36, 54
+  offset: 0, 0
+  index: -1
+shou
+  rotate: true
+  xy: 2, 3
+  size: 29, 35
+  orig: 29, 35
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 39, 3
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+shuijiao
+  rotate: true
+  xy: 137, 39
+  size: 24, 11
+  orig: 26, 13
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 2, 34
+  size: 71, 57
+  orig: 71, 57
+  offset: 0, 0
+  index: -1
+tui
+  rotate: true
+  xy: 75, 40
+  size: 24, 60
+  orig: 24, 60
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: true
+  xy: 75, 66
+  size: 25, 61
+  orig: 25, 61
+  offset: 0, 0
+  index: -1
+xiao
+  rotate: false
+  xy: 138, 78
+  size: 19, 13
+  orig: 21, 15
+  offset: 1, 1
+  index: -1
+zheng
+  rotate: false
+  xy: 138, 65
+  size: 19, 11
+  orig: 21, 13
+  offset: 1, 1
+  index: -1

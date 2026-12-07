@@ -1,0 +1,34 @@
+
+boss10.png
+size: 169,189
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: true
+  xy: 2, 92
+  size: 95, 112
+  orig: 95, 112
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 2, 2
+  size: 88, 87
+  orig: 90, 89
+  offset: 1, 1
+  index: -1
+youshou
+  rotate: false
+  xy: 116, 126
+  size: 42, 61
+  orig: 42, 61
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: false
+  xy: 91, 2
+  size: 76, 88
+  orig: 76, 88
+  offset: 0, 0
+  index: -1

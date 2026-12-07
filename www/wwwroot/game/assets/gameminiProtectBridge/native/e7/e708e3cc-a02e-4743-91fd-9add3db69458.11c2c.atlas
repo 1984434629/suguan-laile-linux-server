@@ -1,0 +1,146 @@
+
+Ghost_4.png
+size: 62,392
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gan
+  rotate: false
+  xy: 2, 55
+  size: 33, 128
+  orig: 38, 134
+  offset: 1, 1
+  index: -1
+jiaoyou
+  rotate: true
+  xy: 2, 3
+  size: 17, 18
+  orig: 19, 20
+  offset: 1, 1
+  index: -1
+jiaozuo
+  rotate: false
+  xy: 37, 109
+  size: 22, 16
+  orig: 24, 18
+  offset: 1, 1
+  index: -1
+shenti
+  rotate: true
+  xy: 2, 302
+  size: 38, 53
+  orig: 40, 55
+  offset: 1, 1
+  index: -1
+shouyou1
+  rotate: false
+  xy: 32, 13
+  size: 25, 25
+  orig: 27, 27
+  offset: 1, 1
+  index: -1
+shouyou2
+  rotate: false
+  xy: 39, 159
+  size: 21, 29
+  orig: 23, 31
+  offset: 1, 1
+  index: -1
+shouyou3
+  rotate: false
+  xy: 37, 40
+  size: 20, 17
+  orig: 22, 19
+  offset: 1, 1
+  index: -1
+shouzuo1
+  rotate: false
+  xy: 2, 38
+  size: 28, 15
+  orig: 30, 17
+  offset: 1, 1
+  index: -1
+shouzuo2
+  rotate: false
+  xy: 37, 127
+  size: 22, 30
+  orig: 24, 32
+  offset: 1, 1
+  index: -1
+shouzuo3
+  rotate: false
+  xy: 37, 59
+  size: 20, 20
+  orig: 22, 22
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 2, 342
+  size: 58, 48
+  orig: 60, 138
+  offset: 1, 89
+  index: -1
+touying
+  rotate: true
+  xy: 2, 223
+  size: 77, 49
+  orig: 116, 92
+  offset: 24, 20
+  index: -1
+tuiyou1
+  rotate: false
+  xy: 41, 190
+  size: 19, 31
+  orig: 21, 33
+  offset: 1, 1
+  index: -1
+tuiyou2
+  rotate: true
+  xy: 2, 185
+  size: 15, 35
+  orig: 17, 37
+  offset: 1, 1
+  index: -1
+tuizuo1
+  rotate: true
+  xy: 2, 202
+  size: 19, 37
+  orig: 21, 39
+  offset: 1, 1
+  index: -1
+tuizuo2
+  rotate: false
+  xy: 37, 81
+  size: 21, 26
+  orig: 23, 28
+  offset: 1, 1
+  index: -1
+yankuang
+  rotate: false
+  xy: 2, 22
+  size: 24, 14
+  orig: 26, 16
+  offset: 1, 1
+  index: -1
+yanzhuyou
+  rotate: false
+  xy: 53, 289
+  size: 5, 4
+  orig: 7, 6
+  offset: 1, 1
+  index: -1
+yanzhuzuo
+  rotate: false
+  xy: 53, 295
+  size: 6, 5
+  orig: 8, 7
+  offset: 1, 1
+  index: -1
+zui
+  rotate: false
+  xy: 22, 2
+  size: 14, 9
+  orig: 16, 11
+  offset: 1, 1
+  index: -1

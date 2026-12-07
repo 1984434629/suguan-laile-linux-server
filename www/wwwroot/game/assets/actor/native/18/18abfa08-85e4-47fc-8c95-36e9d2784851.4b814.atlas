@@ -1,0 +1,76 @@
+
+6.png
+size: 337,67
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 308, 3
+  size: 30, 25
+  orig: 32, 27
+  offset: 1, 1
+  index: -1
+bitipao
+  rotate: true
+  xy: 310, 36
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+shou
+  rotate: false
+  xy: 185, 5
+  size: 39, 60
+  orig: 39, 60
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 140, 4
+  size: 43, 61
+  orig: 43, 61
+  offset: 0, 0
+  index: -1
+shui
+  rotate: true
+  xy: 279, 3
+  size: 30, 27
+  orig: 32, 29
+  offset: 1, 1
+  index: -1
+st
+  rotate: false
+  xy: 81, 2
+  size: 57, 63
+  orig: 57, 63
+  offset: 0, 0
+  index: -1
+tui
+  rotate: false
+  xy: 226, 5
+  size: 25, 60
+  orig: 25, 61
+  offset: 0, 1
+  index: -1
+tui1
+  rotate: false
+  xy: 253, 3
+  size: 24, 62
+  orig: 24, 62
+  offset: 0, 0
+  index: -1
+x
+  rotate: true
+  xy: 2, 4
+  size: 61, 77
+  orig: 63, 79
+  offset: 1, 1
+  index: -1
+xiao
+  rotate: true
+  xy: 279, 35
+  size: 30, 29
+  orig: 32, 31
+  offset: 1, 1
+  index: -1

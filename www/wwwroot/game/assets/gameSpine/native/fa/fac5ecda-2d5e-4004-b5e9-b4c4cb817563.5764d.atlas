@@ -1,0 +1,20 @@
+
+packed.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pingzi
+ rotate: true
+ xy: 353, 292
+ size: 43, 46
+ orig: 146, 71
+ offset: 5, 12
+ index: -1
+tuowei
+ rotate: false
+ xy: 516, 491
+ size: 90, 44
+ orig: 146, 71
+ offset: 30, 10
+ index: -1

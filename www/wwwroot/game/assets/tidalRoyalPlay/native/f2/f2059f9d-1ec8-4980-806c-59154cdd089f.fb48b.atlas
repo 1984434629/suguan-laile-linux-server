@@ -1,0 +1,41 @@
+
+jlcy_startgame.png
+size: 1796,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2_0
+  rotate: false
+  xy: 724, 34
+  size: 466, 179
+  orig: 468, 181
+  offset: 1, 1
+  index: -1
+2_1
+  rotate: false
+  xy: 1192, 2
+  size: 225, 211
+  orig: 227, 214
+  offset: 1, 1
+  index: -1
+2_2
+  rotate: true
+  xy: 1446, 44
+  size: 477, 348
+  orig: 479, 350
+  offset: 1, 1
+  index: -1
+2_3
+  rotate: false
+  xy: 2, 100
+  size: 720, 421
+  orig: 722, 437
+  offset: 1, 8
+  index: -1
+2_4
+  rotate: false
+  xy: 724, 215
+  size: 720, 306
+  orig: 722, 308
+  offset: 1, 1
+  index: -1

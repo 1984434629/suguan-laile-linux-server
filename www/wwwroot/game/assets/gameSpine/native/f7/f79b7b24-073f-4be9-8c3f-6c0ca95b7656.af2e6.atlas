@@ -1,0 +1,13 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Wrench
+ rotate: false
+ xy: 187, 290
+ size: 85, 84
+ orig: 85, 84
+ offset: 0, 0
+ index: -1

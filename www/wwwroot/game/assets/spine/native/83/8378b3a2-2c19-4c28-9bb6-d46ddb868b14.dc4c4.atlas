@@ -1,0 +1,13 @@
+
+role_bullet_1.png
+size: 40,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+role_bullet_1
+  rotate: false
+  xy: 2, 2
+  size: 36, 84
+  orig: 37, 86
+  offset: 0, 1
+  index: -1

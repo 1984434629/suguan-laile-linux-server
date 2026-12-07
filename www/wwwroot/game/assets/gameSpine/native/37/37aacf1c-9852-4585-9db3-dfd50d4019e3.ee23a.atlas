@@ -1,0 +1,48 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/dian2_01
+ rotate: true
+ xy: 995, 339
+ size: 100, 270
+ orig: 100, 270
+ offset: 0, 0
+ index: -1
+images/dian2_02
+ rotate: true
+ xy: 211, 363
+ size: 100, 270
+ orig: 100, 270
+ offset: 0, 0
+ index: -1
+images/dian2_03
+ rotate: true
+ xy: 485, 429
+ size: 100, 270
+ orig: 100, 270
+ offset: 0, 0
+ index: -1
+images/dian2_04
+ rotate: true
+ xy: 759, 443
+ size: 100, 270
+ orig: 100, 270
+ offset: 0, 0
+ index: -1
+images/dian2_05
+ rotate: true
+ xy: 1033, 457
+ size: 100, 270
+ orig: 100, 270
+ offset: 0, 0
+ index: -1
+yuandian
+ rotate: false
+ xy: 167, 526
+ size: 34, 34
+ orig: 54, 54
+ offset: 10, 10
+ index: -1

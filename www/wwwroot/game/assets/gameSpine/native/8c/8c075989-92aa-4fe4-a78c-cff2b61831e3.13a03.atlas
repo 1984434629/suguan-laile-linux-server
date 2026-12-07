@@ -1,0 +1,20 @@
+
+packed.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jian1
+ rotate: false
+ xy: 604, 672
+ size: 110, 58
+ orig: 175, 85
+ offset: 1, 13
+ index: -1
+tuowei
+ rotate: false
+ xy: 800, 685
+ size: 99, 54
+ orig: 175, 85
+ offset: 76, 16
+ index: -1

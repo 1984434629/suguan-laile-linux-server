@@ -1,0 +1,55 @@
+
+boss1.png
+size: 178,177
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+l1`111
+  rotate: false
+  xy: 2, 61
+  size: 77, 114
+  orig: 77, 114
+  offset: 0, 0
+  index: -1
+l2222
+  rotate: false
+  xy: 138, 11
+  size: 38, 57
+  orig: 38, 57
+  offset: 0, 0
+  index: -1
+l3333
+  rotate: false
+  xy: 92, 9
+  size: 44, 59
+  orig: 44, 59
+  offset: 0, 0
+  index: -1
+l4444
+  rotate: false
+  xy: 81, 94
+  size: 70, 81
+  orig: 70, 82
+  offset: 0, 1
+  index: -1
+l4445
+  rotate: true
+  xy: 2, 2
+  size: 57, 88
+  orig: 57, 88
+  offset: 0, 0
+  index: -1
+l5555
+  rotate: true
+  xy: 81, 70
+  size: 22, 59
+  orig: 22, 59
+  offset: 0, 0
+  index: -1
+l6666
+  rotate: false
+  xy: 153, 115
+  size: 23, 60
+  orig: 23, 60
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+shan_guang.png
+size: 171,99
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+  rotate: false
+  xy: 2, 2
+  size: 95, 95
+  orig: 106, 106
+  offset: 5, 5
+  index: -1
+yuandian
+  rotate: false
+  xy: 99, 27
+  size: 70, 70
+  orig: 80, 80
+  offset: 5, 5
+  index: -1

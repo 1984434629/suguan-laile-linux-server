@@ -1,0 +1,83 @@
+
+baomu.png
+size: 267,81
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biaoqing1
+  rotate: true
+  xy: 234, 43
+  size: 36, 15
+  orig: 36, 15
+  offset: 0, 0
+  index: -1
+biaoqing2
+  rotate: true
+  xy: 251, 46
+  size: 33, 13
+  orig: 33, 13
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 70, 15
+  size: 57, 64
+  orig: 57, 64
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 129, 25
+  size: 32, 54
+  orig: 32, 54
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: true
+  xy: 167, 2
+  size: 27, 44
+  orig: 27, 44
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 2, 4
+  size: 75, 66
+  orig: 75, 66
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: false
+  xy: 200, 42
+  size: 32, 37
+  orig: 32, 37
+  offset: 0, 0
+  index: -1
+tui12
+  rotate: false
+  xy: 247, 7
+  size: 18, 34
+  orig: 18, 34
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: false
+  xy: 213, 4
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+tui22
+  rotate: true
+  xy: 129, 5
+  size: 18, 36
+  orig: 18, 36
+  offset: 0, 0
+  index: -1
+yaoshi
+  rotate: false
+  xy: 163, 31
+  size: 35, 48
+  orig: 35, 48
+  offset: 0, 0
+  index: -1

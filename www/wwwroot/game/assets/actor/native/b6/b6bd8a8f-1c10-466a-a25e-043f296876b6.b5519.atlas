@@ -1,0 +1,97 @@
+
+201.png
+size: 180,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2biaoqing1
+  rotate: true
+  xy: 148, 113
+  size: 27, 14
+  orig: 29, 16
+  offset: 1, 1
+  index: -1
+2biaoqing2
+  rotate: false
+  xy: 148, 98
+  size: 27, 13
+  orig: 29, 15
+  offset: 1, 1
+  index: -1
+2biaoqing3
+  rotate: true
+  xy: 164, 116
+  size: 24, 13
+  orig: 26, 15
+  offset: 1, 1
+  index: -1
+2shenti
+  rotate: true
+  xy: 79, 2
+  size: 49, 60
+  orig: 49, 60
+  offset: 0, 0
+  index: -1
+2shouyou
+  rotate: false
+  xy: 41, 4
+  size: 36, 45
+  orig: 36, 45
+  offset: 0, 0
+  index: -1
+2shouzuo
+  rotate: false
+  xy: 2, 4
+  size: 37, 45
+  orig: 37, 45
+  offset: 0, 0
+  index: -1
+2tou
+  rotate: true
+  xy: 50, 53
+  size: 87, 57
+  orig: 89, 67
+  offset: 1, 9
+  index: -1
+2toufa
+  rotate: true
+  xy: 2, 51
+  size: 89, 46
+  orig: 89, 46
+  offset: 0, 0
+  index: -1
+2toufayou
+  rotate: true
+  xy: 109, 97
+  size: 43, 37
+  orig: 43, 37
+  offset: 0, 0
+  index: -1
+2toufazuo
+  rotate: true
+  xy: 141, 11
+  size: 43, 37
+  orig: 43, 37
+  offset: 0, 0
+  index: -1
+2tuiyou
+  rotate: false
+  xy: 128, 56
+  size: 16, 39
+  orig: 16, 39
+  offset: 0, 0
+  index: -1
+2tuizuo
+  rotate: false
+  xy: 109, 56
+  size: 17, 39
+  orig: 17, 39
+  offset: 0, 0
+  index: -1
+bitipao
+  rotate: true
+  xy: 146, 66
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1

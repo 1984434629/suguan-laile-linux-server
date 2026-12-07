@@ -1,0 +1,76 @@
+
+16.png
+size: 274,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 222, 41
+  size: 37, 13
+  orig: 39, 15
+  offset: 1, 1
+  index: -1
+2
+  rotate: true
+  xy: 192, 2
+  size: 35, 12
+  orig: 37, 14
+  offset: 1, 1
+  index: -1
+bitipao
+  rotate: true
+  xy: 165, 3
+  size: 29, 25
+  orig: 31, 27
+  offset: 1, 1
+  index: -1
+s
+  rotate: true
+  xy: 206, 10
+  size: 27, 56
+  orig: 27, 56
+  offset: 0, 0
+  index: -1
+s1
+  rotate: true
+  xy: 107, 3
+  size: 29, 56
+  orig: 29, 56
+  offset: 0, 0
+  index: -1
+st
+  rotate: false
+  xy: 176, 39
+  size: 44, 71
+  orig: 44, 71
+  offset: 0, 0
+  index: -1
+t
+  rotate: true
+  xy: 107, 34
+  size: 76, 67
+  orig: 78, 69
+  offset: 1, 1
+  index: -1
+tui
+  rotate: false
+  xy: 222, 56
+  size: 25, 54
+  orig: 31, 54
+  offset: 6, 0
+  index: -1
+tui1
+  rotate: false
+  xy: 249, 56
+  size: 23, 54
+  orig: 23, 54
+  offset: 0, 0
+  index: -1
+xg
+  rotate: false
+  xy: 2, 5
+  size: 103, 105
+  orig: 105, 107
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,13 @@
+
+chouka1.png
+size: 374,371
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+getHero_1
+  rotate: false
+  xy: 2, 2
+  size: 370, 367
+  orig: 370, 367
+  offset: 0, 0
+  index: -1

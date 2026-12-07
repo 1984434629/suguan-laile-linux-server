@@ -1,0 +1,90 @@
+
+role_robot.png
+size: 669,153
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 182, 13
+  size: 165, 138
+  orig: 165, 138
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 2, 2
+  size: 178, 149
+  orig: 183, 153
+  offset: 3, 2
+  index: -1
+b1_01
+  rotate: true
+  xy: 612, 46
+  size: 45, 54
+  orig: 77, 77
+  offset: 18, 15
+  index: -1
+b1_02
+  rotate: true
+  xy: 607, 93
+  size: 58, 57
+  orig: 78, 77
+  offset: 14, 11
+  index: -1
+b1_03
+  rotate: true
+  xy: 484, 14
+  size: 67, 64
+  orig: 77, 77
+  offset: 6, 6
+  index: -1
+b1_04
+  rotate: true
+  xy: 416, 12
+  size: 69, 66
+  orig: 77, 78
+  offset: 5, 6
+  index: -1
+b1_05
+  rotate: false
+  xy: 416, 83
+  size: 67, 68
+  orig: 78, 78
+  offset: 6, 5
+  index: -1
+b1_06
+  rotate: true
+  xy: 546, 87
+  size: 64, 59
+  orig: 77, 78
+  offset: 6, 9
+  index: -1
+b1_07
+  rotate: true
+  xy: 485, 85
+  size: 66, 59
+  orig: 77, 77
+  offset: 5, 10
+  index: -1
+b1_08
+  rotate: true
+  xy: 550, 24
+  size: 61, 60
+  orig: 78, 77
+  offset: 5, 10
+  index: -1
+b1_09
+  rotate: true
+  xy: 612, 3
+  size: 41, 55
+  orig: 77, 77
+  offset: 15, 13
+  index: -1
+d1
+  rotate: false
+  xy: 349, 11
+  size: 65, 140
+  orig: 232, 232
+  offset: 83, 17
+  index: -1

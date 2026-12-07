@@ -1,0 +1,160 @@
+
+Ghost_2.png
+size: 174,121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiaoyou
+  rotate: true
+  xy: 107, 2
+  size: 20, 18
+  orig: 22, 20
+  offset: 1, 1
+  index: -1
+jiaozuo
+  rotate: true
+  xy: 151, 76
+  size: 20, 21
+  orig: 22, 24
+  offset: 1, 1
+  index: -1
+kua
+  rotate: false
+  xy: 44, 2
+  size: 32, 24
+  orig: 34, 26
+  offset: 1, 1
+  index: -1
+lanqiu
+  rotate: false
+  xy: 81, 45
+  size: 30, 30
+  orig: 32, 32
+  offset: 1, 1
+  index: -1
+shenti
+  rotate: false
+  xy: 44, 28
+  size: 35, 40
+  orig: 35, 40
+  offset: 0, 0
+  index: -1
+shouyou1
+  rotate: true
+  xy: 109, 24
+  size: 19, 28
+  orig: 21, 31
+  offset: 1, 1
+  index: -1
+shouyou2
+  rotate: true
+  xy: 147, 4
+  size: 18, 24
+  orig: 20, 26
+  offset: 1, 1
+  index: -1
+shouyou3
+  rotate: true
+  xy: 127, 2
+  size: 20, 18
+  orig: 22, 20
+  offset: 1, 1
+  index: -1
+shouzuo1
+  rotate: true
+  xy: 78, 2
+  size: 24, 27
+  orig: 26, 29
+  offset: 1, 1
+  index: -1
+shouzuo2
+  rotate: false
+  xy: 129, 88
+  size: 20, 31
+  orig: 22, 34
+  offset: 1, 2
+  index: -1
+shouzuo3
+  rotate: false
+  xy: 151, 98
+  size: 21, 21
+  orig: 23, 23
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 81, 77
+  size: 46, 42
+  orig: 48, 44
+  offset: 1, 1
+  index: -1
+toufa
+  rotate: true
+  xy: 2, 2
+  size: 66, 40
+  orig: 66, 59
+  offset: 0, 19
+  index: -1
+touying
+  rotate: false
+  xy: 2, 70
+  size: 77, 49
+  orig: 116, 92
+  offset: 24, 20
+  index: -1
+tuiyou1
+  rotate: false
+  xy: 113, 45
+  size: 19, 30
+  orig: 21, 32
+  offset: 1, 1
+  index: -1
+tuiyou2
+  rotate: false
+  xy: 155, 44
+  size: 16, 30
+  orig: 18, 32
+  offset: 1, 1
+  index: -1
+tuizuo1
+  rotate: true
+  xy: 139, 24
+  size: 18, 28
+  orig: 20, 30
+  offset: 1, 1
+  index: -1
+tuizuo2
+  rotate: false
+  xy: 134, 46
+  size: 19, 28
+  orig: 21, 30
+  offset: 1, 1
+  index: -1
+yankuang
+  rotate: false
+  xy: 81, 33
+  size: 26, 10
+  orig: 28, 13
+  offset: 1, 1
+  index: -1
+yanzhuyou
+  rotate: false
+  xy: 137, 82
+  size: 5, 4
+  orig: 8, 11
+  offset: 1, 6
+  index: -1
+yanzhuzuo
+  rotate: true
+  xy: 144, 82
+  size: 4, 5
+  orig: 6, 7
+  offset: 1, 1
+  index: -1
+zui
+  rotate: false
+  xy: 129, 81
+  size: 6, 5
+  orig: 8, 7
+  offset: 1, 1
+  index: -1

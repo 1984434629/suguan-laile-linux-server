@@ -1,0 +1,55 @@
+
+packed.png
+size: 768, 768
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skill035_hit_0002
+ rotate: true
+ xy: 482, 492
+ size: 99, 91
+ orig: 135, 98
+ offset: 18, 1
+ index: -1
+skill035_hit_0003
+ rotate: true
+ xy: 651, 334
+ size: 111, 105
+ orig: 113, 108
+ offset: 1, 1
+ index: -1
+skill035_hit_0006
+ rotate: true
+ xy: 0, 437
+ size: 100, 104
+ orig: 102, 106
+ offset: 1, 1
+ index: -1
+skill037_hit_0000
+ rotate: true
+ xy: 651, 449
+ size: 96, 102
+ orig: 101, 107
+ offset: 3, 2
+ index: -1
+skill037_hit_0001
+ rotate: true
+ xy: 339, 387
+ size: 140, 139
+ orig: 145, 143
+ offset: 2, 2
+ index: -1
+skill037_hit_0002
+ rotate: false
+ xy: 187, 387
+ size: 148, 154
+ orig: 153, 158
+ offset: 3, 2
+ index: -1
+skill037_hit_0003
+ rotate: true
+ xy: 484, 334
+ size: 154, 163
+ orig: 158, 168
+ offset: 2, 2
+ index: -1

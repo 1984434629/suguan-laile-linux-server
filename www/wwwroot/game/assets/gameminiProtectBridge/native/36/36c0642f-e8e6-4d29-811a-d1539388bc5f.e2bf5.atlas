@@ -1,0 +1,104 @@
+
+Ghost_1.png
+size: 427,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huaye
+  rotate: false
+  xy: 2, 15
+  size: 109, 103
+  orig: 109, 103
+  offset: 0, 0
+  index: -1
+shou
+  rotate: false
+  xy: 172, 8
+  size: 55, 28
+  orig: 55, 28
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 384, 28
+  size: 22, 20
+  orig: 24, 22
+  offset: 1, 1
+  index: -1
+shou2
+  rotate: false
+  xy: 346, 4
+  size: 36, 44
+  orig: 36, 44
+  offset: 0, 0
+  index: -1
+st
+  rotate: true
+  xy: 113, 38
+  size: 80, 121
+  orig: 80, 121
+  offset: 0, 0
+  index: -1
+sz
+  rotate: false
+  xy: 236, 54
+  size: 110, 64
+  orig: 112, 66
+  offset: 1, 1
+  index: -1
+tou x
+  rotate: false
+  xy: 348, 50
+  size: 77, 68
+  orig: 79, 70
+  offset: 1, 1
+  index: -1
+touying
+  rotate: false
+  xy: 236, 3
+  size: 77, 49
+  orig: 116, 92
+  offset: 24, 20
+  index: -1
+yb1
+  rotate: false
+  xy: 384, 4
+  size: 18, 22
+  orig: 26, 24
+  offset: 1, 1
+  index: -1
+yb2
+  rotate: false
+  xy: 408, 26
+  size: 17, 22
+  orig: 26, 24
+  offset: 1, 1
+  index: -1
+yt
+  rotate: false
+  xy: 113, 6
+  size: 57, 30
+  orig: 57, 30
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 2, 4
+  size: 7, 9
+  orig: 9, 11
+  offset: 1, 1
+  index: -1
+yz1
+  rotate: false
+  xy: 11, 5
+  size: 6, 8
+  orig: 8, 10
+  offset: 1, 1
+  index: -1
+zt
+  rotate: true
+  xy: 315, 2
+  size: 50, 29
+  orig: 50, 29
+  offset: 0, 0
+  index: -1

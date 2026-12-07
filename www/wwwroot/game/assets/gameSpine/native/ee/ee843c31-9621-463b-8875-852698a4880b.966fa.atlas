@@ -1,0 +1,41 @@
+
+packed.png
+size: 1536, 1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangzhao
+ rotate: true
+ xy: 1473, 577
+ size: 84, 48
+ orig: 100, 100
+ offset: 8, 0
+ index: -1
+guangzhao2
+ rotate: false
+ xy: 1473, 457
+ size: 58, 116
+ orig: 256, 196
+ offset: 109, 39
+ index: -1
+menguang
+ rotate: false
+ xy: 383, 1022
+ size: 100, 84
+ orig: 100, 100
+ offset: 0, 0
+ index: -1
+quan
+ rotate: false
+ xy: 1132, 1099
+ size: 63, 63
+ orig: 64, 64
+ offset: 1, 0
+ index: -1
+yuandian
+ rotate: false
+ xy: 785, 1039
+ size: 34, 34
+ orig: 54, 54
+ offset: 10, 10
+ index: -1

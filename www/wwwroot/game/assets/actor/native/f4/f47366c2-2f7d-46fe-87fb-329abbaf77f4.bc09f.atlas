@@ -1,0 +1,83 @@
+
+boss13.png
+size: 511,101
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 140, 97
+  orig: 140, 97
+  offset: 0, 0
+  index: -1
+11
+  rotate: false
+  xy: 144, 2
+  size: 81, 97
+  orig: 83, 99
+  offset: 1, 1
+  index: -1
+111
+  rotate: true
+  xy: 265, 15
+  size: 84, 75
+  orig: 84, 75
+  offset: 0, 0
+  index: -1
+1111
+  rotate: false
+  xy: 342, 25
+  size: 39, 74
+  orig: 39, 74
+  offset: 0, 0
+  index: -1
+11111
+  rotate: false
+  xy: 476, 69
+  size: 33, 30
+  orig: 35, 32
+  offset: 1, 1
+  index: -1
+111111111
+  rotate: false
+  xy: 383, 25
+  size: 39, 74
+  orig: 39, 74
+  offset: 0, 0
+  index: -1
+111112
+  rotate: true
+  xy: 424, 3
+  size: 32, 41
+  orig: 34, 43
+  offset: 1, 1
+  index: -1
+1111122
+  rotate: false
+  xy: 476, 37
+  size: 33, 30
+  orig: 35, 32
+  offset: 1, 1
+  index: -1
+11111222
+  rotate: true
+  xy: 467, 3
+  size: 32, 41
+  orig: 34, 43
+  offset: 1, 1
+  index: -1
+1212
+  rotate: false
+  xy: 424, 49
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+121221
+  rotate: true
+  xy: 227, 11
+  size: 88, 36
+  orig: 88, 36
+  offset: 0, 0
+  index: -1

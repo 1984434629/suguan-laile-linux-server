@@ -1,0 +1,41 @@
+
+role_bullet_3.png
+size: 1606,257
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 2, 85
+  size: 81, 1552
+  orig: 88, 1724
+  offset: 3, 4
+  index: -1
+10
+  rotate: true
+  xy: 1556, 113
+  size: 70, 48
+  orig: 71, 50
+  offset: 0, 1
+  index: -1
+2
+  rotate: true
+  xy: 2, 2
+  size: 81, 1543
+  orig: 89, 1552
+  offset: 4, 5
+  index: -1
+7
+  rotate: true
+  xy: 2, 168
+  size: 87, 1552
+  orig: 89, 1556
+  offset: 1, 2
+  index: -1
+9
+  rotate: true
+  xy: 1556, 185
+  size: 70, 48
+  orig: 71, 50
+  offset: 0, 1
+  index: -1

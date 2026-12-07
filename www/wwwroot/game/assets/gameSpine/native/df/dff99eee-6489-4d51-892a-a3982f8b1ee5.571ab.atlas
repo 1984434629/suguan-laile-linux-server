@@ -1,0 +1,62 @@
+
+packed.png
+size: 512, 512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+ rotate: true
+ xy: 280, 0
+ size: 109, 108
+ orig: 128, 128
+ offset: 10, 10
+ index: -1
+guangxian
+ rotate: false
+ xy: 280, 113
+ size: 101, 100
+ orig: 128, 128
+ offset: 14, 14
+ index: -1
+huoguangdian
+ rotate: true
+ xy: 0, 144
+ size: 94, 96
+ orig: 111, 109
+ offset: 11, 8
+ index: -1
+mask_014
+ rotate: false
+ xy: 230, 371
+ size: 60, 60
+ orig: 64, 64
+ offset: 2, 3
+ index: -1
+nangua
+ rotate: true
+ xy: 76, 310
+ size: 71, 74
+ orig: 100, 100
+ offset: 15, 15
+ index: -1
+nanguaguang
+ rotate: false
+ xy: 0, 0
+ size: 140, 140
+ orig: 213, 213
+ offset: 36, 35
+ index: -1
+touying
+ rotate: true
+ xy: 243, 116
+ size: 71, 22
+ orig: 71, 22
+ offset: 0, 0
+ index: -1
+yanjingzui
+ rotate: false
+ xy: 144, 0
+ size: 132, 112
+ orig: 159, 138
+ offset: 13, 12
+ index: -1

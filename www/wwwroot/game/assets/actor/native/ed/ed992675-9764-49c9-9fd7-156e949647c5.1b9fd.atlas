@@ -1,0 +1,48 @@
+
+boss8.png
+size: 136,195
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6
+  rotate: true
+  xy: 42, 2
+  size: 71, 58
+  orig: 73, 60
+  offset: 1, 1
+  index: -1
+66
+  rotate: false
+  xy: 2, 9
+  size: 38, 65
+  orig: 38, 65
+  offset: 0, 0
+  index: -1
+666
+  rotate: false
+  xy: 2, 76
+  size: 52, 117
+  orig: 52, 117
+  offset: 0, 0
+  index: -1
+6666
+  rotate: false
+  xy: 103, 108
+  size: 31, 85
+  orig: 31, 85
+  offset: 0, 0
+  index: -1
+66666
+  rotate: false
+  xy: 103, 19
+  size: 27, 87
+  orig: 27, 87
+  offset: 0, 0
+  index: -1
+666666
+  rotate: false
+  xy: 56, 75
+  size: 45, 118
+  orig: 45, 118
+  offset: 0, 0
+  index: -1

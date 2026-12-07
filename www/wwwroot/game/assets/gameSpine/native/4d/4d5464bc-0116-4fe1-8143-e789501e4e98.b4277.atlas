@@ -1,0 +1,20 @@
+
+packed.png
+size: 256, 256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangqiu1
+ rotate: true
+ xy: 118, 0
+ size: 56, 63
+ orig: 64, 69
+ offset: 2, 2
+ index: -1
+guangqiu2
+ rotate: true
+ xy: 0, 0
+ size: 36, 114
+ orig: 39, 121
+ offset: 2, 4
+ index: -1

@@ -1,0 +1,13 @@
+
+redhat_circle.png
+size: 155,155
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jd
+  rotate: false
+  xy: 2, 2
+  size: 151, 151
+  orig: 152, 152
+  offset: 0, 1
+  index: -1

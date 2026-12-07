@@ -1,0 +1,83 @@
+
+boss18.png
+size: 607,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bee1
+  rotate: false
+  xy: 2, 297
+  size: 408, 265
+  orig: 408, 265
+  offset: 0, 0
+  index: -1
+bee1_1
+  rotate: true
+  xy: 532, 185
+  size: 73, 72
+  orig: 73, 73
+  offset: 0, 0
+  index: -1
+bee1_2
+  rotate: true
+  xy: 544, 315
+  size: 62, 61
+  orig: 63, 63
+  offset: 0, 1
+  index: -1
+bee2
+  rotate: false
+  xy: 275, 145
+  size: 130, 150
+  orig: 130, 150
+  offset: 0, 0
+  index: -1
+bee3
+  rotate: false
+  xy: 392, 22
+  size: 91, 121
+  orig: 91, 121
+  offset: 0, 0
+  index: -1
+bee4
+  rotate: true
+  xy: 485, 33
+  size: 117, 93
+  orig: 117, 93
+  offset: 0, 0
+  index: -1
+bee5
+  rotate: false
+  xy: 2, 2
+  size: 271, 293
+  orig: 271, 354
+  offset: 0, 61
+  index: -1
+bee6
+  rotate: false
+  xy: 275, 6
+  size: 115, 137
+  orig: 115, 137
+  offset: 0, 0
+  index: -1
+bee7
+  rotate: true
+  xy: 412, 260
+  size: 117, 130
+  orig: 117, 130
+  offset: 0, 0
+  index: -1
+bee8
+  rotate: true
+  xy: 407, 152
+  size: 106, 123
+  orig: 108, 123
+  offset: 1, 0
+  index: -1
+shengbo
+  rotate: false
+  xy: 412, 379
+  size: 183, 183
+  orig: 187, 187
+  offset: 2, 2
+  index: -1
